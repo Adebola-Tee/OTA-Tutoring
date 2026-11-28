@@ -1,6 +1,8 @@
 .shop-hero { background: linear-gradient(135deg, #fbfaf7 0%, #f1eefb 52%, #eaf8f3 100%); }
 .shop-note { margin-top: 18px; color: var(--muted); font-size: 12px; }
 .category-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+/* Keep the single featured academic collection centered on the Shop page. */
+.shop-page .category-grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; }
 .category-card { display: flex; min-height: 430px; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 25px; background: #fff; box-shadow: 0 18px 48px rgba(20,33,63,.08); transition: transform .22s, box-shadow .22s; }
 .category-card:hover { transform: translateY(-5px); box-shadow: 0 24px 58px rgba(20,33,63,.13); }
 .category-visual { position: relative; min-height: 205px; overflow: hidden; background: linear-gradient(145deg, #dff5ee, #edeafb 58%, #f7e3d8); }
