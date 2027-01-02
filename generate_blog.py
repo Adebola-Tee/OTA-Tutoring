@@ -17,7 +17,7 @@ CONTENT_DIR = ROOT / "content" / "blog"
 OUTPUT_DIR = ROOT / "blog"
 SITE_URL = "https://otalearningstudio.com"
 BOOKING_URL = "#consultation"
-EMAIL = "taiwo@otalearningstudio.com"
+EMAIL = "taiwooloyede49@gmail.com"
 
 
 @dataclass
