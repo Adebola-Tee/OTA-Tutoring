@@ -190,7 +190,7 @@
     const enquiry = lines.filter((line) => !/^(Phone number|Email|Curriculum\/exam): (null)?$/.test(line)).join('\n');
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(enquiry)}`;
     next.querySelector('.consultation-reopen').onclick = () => window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-    next.querySelector('.consultation-email').onclick = () => window.open('mailto:taiwo@otalearningstudio.com?subject=Tutoring%20enquiry&body=' + encodeURIComponent(enquiry), '_blank', 'noopener,noreferrer');
+    next.querySelector('.consultation-email').onclick = () => window.open('mailto:taiwooloyede49@gmail.com?subject=Tutoring%20enquiry&body=' + encodeURIComponent(enquiry), '_blank', 'noopener,noreferrer');
     next.hidden = false;
     track('consultation_handoff');
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
