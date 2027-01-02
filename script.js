@@ -217,3 +217,18 @@ blogSearch?.addEventListener('input', () => {
 
   if (noBlogResults) noBlogResults.hidden = visibleCount > 0;
 });
+
+// Route legacy email links on older static pages to the current enquiry inbox.
+// Keep this until their generated HTML can be refreshed.
+const formerEmail = 'taiwo@otalearningstudio.com';
+const enquiryEmail = 'taiwooloyede49@gmail.com';
+document.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+  const href = link.getAttribute('href');
+  if (!href || !href.toLowerCase().includes(formerEmail)) return;
+  link.setAttribute('href', href.replace(/taiwo@otalearningstudio\.com/gi, enquiryEmail));
+  link.childNodes.forEach((node) => {
+    if (node.nodeType === Node.TEXT_NODE && node.textContent.includes(formerEmail)) {
+      node.textContent = node.textContent.replace(/taiwo@otalearningstudio\.com/gi, enquiryEmail);
+    }
+  });
+});
