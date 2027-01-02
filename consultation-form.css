@@ -38,6 +38,10 @@ body.consultation-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .consultation-panel { animation: none; } }
 
 .consultation-next[hidden] { display: none; }
+.consultation-direct { margin: 0; padding: 14px 25px; border-bottom: 1px solid #dce5e0; color: #34435a; font-size: 15px; line-height: 1.5; }
+.consultation-direct a { color: #12643a; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.consultation-direct a:focus-visible { outline: 3px solid #12643a; outline-offset: 3px; }
+@media(max-width:560px) { .consultation-direct { padding-inline: 17px; } }
 .consultation-next { margin: 0 25px 30px; padding: 18px; border: 1px solid #bfd9cc; border-radius: 12px; background: #edf8f2; color: #14213f; }
 .consultation-next h3 { margin: 0 0 8px; }
 .consultation-next p { font-size: 15px; line-height: 1.6; }
