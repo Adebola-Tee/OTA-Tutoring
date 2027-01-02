@@ -64,6 +64,16 @@
 
   if (!modal || !panel || !form) return;
 
+  const quickEnquiry = document.createElement('p');
+  quickEnquiry.className = 'consultation-direct';
+  const quickEnquiryLink = document.createElement('a');
+  quickEnquiryLink.href = directWhatsAppUrl;
+  quickEnquiryLink.target = '_blank';
+  quickEnquiryLink.rel = 'noopener noreferrer';
+  quickEnquiryLink.textContent = 'Ask a quick question on WhatsApp instead →';
+  quickEnquiry.append('Prefer to ask first? ', quickEnquiryLink);
+  form.before(quickEnquiry);
+
   // A first enquiry should not require two contact channels or an exam board.
   ['phone', 'email', 'curriculum'].forEach((name) => {
     const field = form.elements.namedItem(name);
